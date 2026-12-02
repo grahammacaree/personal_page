@@ -25,6 +25,6 @@
     "googleapis": "^189.0.0"
   },
   "devDependencies": {
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.6"
   }
 }
